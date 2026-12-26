@@ -5,7 +5,7 @@ single-page React app. There is no backend and no sign-up: scores are
 stored locally in the browser.
 
 **Live site (after GitHub Pages is enabled for this repo):**
-https://adarshcssnm.github.io/quest-math-joy/
+https://adarsh-ai-dev.github.io/quest-math-joy/
 
 ## What it does
 
@@ -65,7 +65,7 @@ npm run lint      # run ESLint
 
 One-time setup by the repo owner: **Settings > Pages > Build and
 deployment > Source: GitHub Actions**. After that, the site is live at
-https://adarshcssnm.github.io/quest-math-joy/ and redeploys on each
+https://adarsh-ai-dev.github.io/quest-math-joy/ and redeploys on each
 push to `main`.
 
 ## Author
